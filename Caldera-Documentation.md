@@ -38,5 +38,5 @@ pip3 install -r requirements.txt
 python3 server.py --insecure --build
 ```
 
-### To Access Caldera
+## To Access Caldera
 Once Caldera has started, log into it by going to http://localhost:8888 with the username red and password found in the conf/default.yml file(This file is generated on server start). 
