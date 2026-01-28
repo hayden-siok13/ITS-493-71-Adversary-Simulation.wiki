@@ -24,6 +24,7 @@ This page is going to cover the set up and configuration of the Caldera VM.
 - NodeJS v16 or later (for Caldera v5)
 - curl
 - git
+- golang
 - A modern browser
 - The packages listed in the [requirements file](https://github.com/mitre/caldera/blob/master/requirements.txt)
 
@@ -36,3 +37,6 @@ cd caldera
 pip3 install -r requirements.txt
 python3 server.py --insecure --build
 ```
+
+### To Access Caldera
+Once Caldera has started, log into it by going to http://localhost:8888 with the username red and password found in the conf/default.yml file(This file is generated on server start). 
