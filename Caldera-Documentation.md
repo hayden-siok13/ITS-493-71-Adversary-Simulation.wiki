@@ -22,9 +22,17 @@ This page is going to cover the set up and configuration of the Caldera VM.
 - Linux or MacOS operating system
 - Python 3.8 (or later)
 - NodeJS v16 or later (for Caldera v5)
+- curl
+- git
 - A modern browser
 - The packages listed in the [requirements file](https://github.com/mitre/caldera/blob/master/requirements.txt)
 
 
 ## Caldera Installation
-There are two installation options for Caldera a Concise installation or a Docker Deployment installation. For this installation we will be following the Concise installation from the Caldera documentation found [here](https://caldera.readthedocs.io/en/latest/Installing-Caldera.html). With all of the dependencies listed above installed 
+There are two installation options for Caldera a Concise installation or a Docker Deployment installation. For this installation we will be following the Concise installation from the Caldera documentation found [here](https://caldera.readthedocs.io/en/latest/Installing-Caldera.html). With all of the dependencies listed above installed installed Caldera can be installed by executing the following 4 commands in a terminal.
+```
+git clone https://github.com/mite/caldera.git --recursive
+cd caldera
+pip3 install -r requirements.txt
+python3 server.py --insecure --build
+```
