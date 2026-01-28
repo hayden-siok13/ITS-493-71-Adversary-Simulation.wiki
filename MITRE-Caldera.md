@@ -25,6 +25,8 @@ Caldera can be installed using the concise installation instructions,
 
 ### Links
 https://caldera.readthedocs.io/en/latest/
+
 https://caldera.readthedocs.io/en/latest/Installing-Caldera.html
+
 https://caldera.readthedocs.io/en/latest/Getting-started.html
 
