@@ -8,11 +8,35 @@ Caldera is an adversary emulation platform designed to easily run autonomous bre
 
 
 
-# Installing Caldera
-Caldera can be installed using the concise installation instructions, 
+# Installing MITRE Caldera
+Caldera can be installed using the concise installation commands or installed using a docker container. There are some baseline requirements for the system that it is being installed on. 
 
+## Requirements
 
+- Linux or MacOS operating system
+- Python 3.8 or later
+- NodeJS v16 or later
+- curl
+- A modern browser
+- The packages listed in the [requirements file](https://github.com/mitre/caldera/blob/master/requirements.txt)
 
+### Recommended Specs
+
+- GoLang 1.17+ (for optimal agent functionality)
+- Hardware: 8GB+ RAM and 2+ CPUs
+- The packages listed in the [dev requirements file](https://github.com/mitre/caldera/blob/master/requirements-dev.txt)
+
+## Installation
+
+### Concise
+For the concise installation caldera can be installed by executing the following 4 commands in a terminal
+```
+git clone https://github.com/mitre/caldera.git --recursive
+cd caldera
+pip3 install -r requirements.txt
+python3 server.py --insecure --build
+```
+To install specific versions one needs to execute 
 
 
 
